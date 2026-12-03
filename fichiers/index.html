@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bizerte Voyages — Circuits &amp; Découvertes</title>
+
+ 
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pt-5">
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Bizerte Voyages</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal"
+        aria-expanded="false"
+        aria-label="Afficher ou masquer le menu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#accueil">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#circuits">Circuits</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#galerie">Galerie</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#devis">Devis</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section Hero -->
+  <header id="accueil" class="hero-section text-white text-center py-5 my-3">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-7 text-center text-lg-start">
+          <h1 class="display-4 fw-bold mb-3">Explorez Bizerte et ses trésors</h1>
+          <p class="lead mb-4">
+            Des circuits authentiques entre falaises, lagunes et villages côtiers pour préparer vos meilleures escapades estivales.
+          </p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-center justify-content-lg-start">
+            <a href="#circuits" class="btn btn-primary btn-lg w-100 w-md-auto">Voir les circuits</a>
+            <a href="#devis" class="btn btn-outline-light btn-lg w-100 w-md-auto">Demander un devis</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <img
+            src="images/hero.jpg"
+            alt="Vue panoramique de Bizerte"
+            class="img-fluid rounded-3 shadow"
+          />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Circuits -->
+    <section id="circuits" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Nos circuits phares</h2>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Circuit 1 : Promotion -20% -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="images/ichkeul.jpg" class="card-img-top" alt="Parc national de l'Ichkeul" />
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="card-title h5 mb-0">Parc de l'Ichkeul</h3>
+                  <span class="badge bg-danger">-20 %</span>
+                </div>
+                <p class="card-text text-muted">
+                  Journée nature au cœur de la réserve classée à l'UNESCO, observation des paysages et déjeuner terroir.
+                </p>
+                <div class="mt-auto pt-3">
+                  <a href="#devis" class="btn btn-primary w-100">Réserver</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circuit 2 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="images/ghar-el-melh.jpg" class="card-img-top" alt="Ghar El Melh et ses forts" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5 mb-2">Ghar El Melh &amp; Lagune</h3>
+                <p class="card-text text-muted">
+                  Balade historique entre les forts ottomans, le port traditionnel et une pause détente face à la mer.
+                </p>
+                <div class="mt-auto pt-3">
+                  <a href="#devis" class="btn btn-primary w-100">Réserver</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circuit 3 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="images/cap-blanc.jpg" class="card-img-top" alt="Cap Blanc à Bizerte" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5 mb-2">Cap Blanc &amp; Corniche</h3>
+                <p class="card-text text-muted">
+                  Découverte du point septentrional, sentiers côtiers et coucher de soleil inoubliable sur la Méditerranée.
+                </p>
+                <div class="mt-auto pt-3">
+                  <a href="#devis" class="btn btn-primary w-100">Réserver</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Galerie -->
+    <section id="galerie" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Galerie photos</h2>
+
+        <div class="row row-cols-2 row-cols-lg-3 g-4">
+          <div class="col">
+            <img src="images/galerie-1.jpg" alt="Photo 1 de la galerie" class="img-fluid w-100 rounded-3 shadow-sm" />
+          </div>
+          <div class="col">
+            <img src="images/galerie-2.jpg" alt="Photo 2 de la galerie" class="img-fluid w-100 rounded-3 shadow-sm" />
+          </div>
+          <div class="col">
+            <img src="images/galerie-3.jpg" alt="Photo 3 de la galerie" class="img-fluid w-100 rounded-3 shadow-sm" />
+          </div>
+          <div class="col">
+            <img src="images/galerie-4.jpg" alt="Photo 4 de la galerie" class="img-fluid w-100 rounded-3 shadow-sm" />
+          </div>
+          <div class="col">
+            <img src="images/galerie-5.jpg" alt="Photo 5 de la galerie" class="img-fluid w-100 rounded-3 shadow-sm" />
+          </div>
+          <div class="col">
+            <img src="images/galerie-6.jpg" alt="Photo 6 de la galerie" class="img-fluid w-100 rounded-3 shadow-sm" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Formulaire de devis -->
+    <section id="devis" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Demander un devis</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-10 col-lg-8">
+            <form id="formDevis" class="card p-4 shadow-sm">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="nomClient" class="form-label">Nom complet</label>
+                  <input type="text" class="form-control" id="nomClient" placeholder="Ex. Amira Ben Ali" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="emailClient" class="form-label">Adresse e-mail</label>
+                  <input type="email" class="form-control" id="emailClient" placeholder="nom@exemple.com" required />
+                </div>
+
+                <div class="col-12">
+                  <label for="choixCircuit" class="form-label">Choisir un circuit</label>
+                  <select class="form-select" id="choixCircuit" required>
+                    <option value="" selected disabled>Sélectionnez un circuit...</option>
+                    <option value="ichkeul">Parc de l'Ichkeul (-20 %)</option>
+                    <option value="ghar-el-melh">Ghar El Melh &amp; Lagune</option>
+                    <option value="cap-blanc">Cap Blanc &amp; Corniche</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="remarques" class="form-label">Remarques ou nombre de personnes</label>
+                  <textarea class="form-control" id="remarques" rows="3" placeholder="Précisez vos dates ou demandes particulières..."></textarea>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="acceptationConditions" required />
+                    <label class="form-check-label" for="acceptationConditions">
+                      J'accepte d'être recontacté par Bizerte Voyages concernant ma demande.
+                    </label>
+                  </div>
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-primary w-100 w-md-auto px-4">
+                    Envoyer la demande
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Alerte de confirmation fermable -->
+            <div id="alerteConfirmation" class="alert alert-success alert-dismissible fade d-none mt-4" role="alert">
+              <strong>Demande envoyée !</strong> Merci pour votre message, l'équipe Bizerte Voyages vous répondra rapidement.
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fermer"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="bg-dark text-white text-center py-4 mt-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-center align-items-center gap-2">
+      <span>&copy; Bizerte Voyages</span>
+      <span class="d-none d-sm-inline">•</span>
+      <span>Tous droits réservés</span>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (inclut Popper) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Affichage de l'alerte de succès lors de la soumission du formulaire -->
+  <script>
+    const formDevis = document.getElementById('formDevis');
+    const alerteConfirmation = document.getElementById('alerteConfirmation');
+
+    formDevis.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!formDevis.checkValidity()) {
+        formDevis.reportValidity();
+        return;
+      }
+      alerteConfirmation.classList.remove('d-none');
+      alerteConfirmation.classList.add('show');
+      formDevis.reset();
+    });
+  </script>
+</body>
+</html>
